@@ -1,4 +1,15 @@
 {
-  "updated": "",
-  "certs": []
+  "updated": "2026-12-19",
+  "certs": [
+    {
+      "products": "TAPIOCA PEARLS 3KG",
+      "skus": "TAPIOCA PEARLS TAIWAN",
+      "certNo": "CP35101070126",
+      "body": "JAKIM",
+      "issued": "2026-01-26",
+      "expiry": "2028-01-29",
+      "file": "",
+      "notes": ""
+    }
+  ]
 }

@@ -48,6 +48,7 @@ main{padding:22px 0 48px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;white-space:pre-line}
 .toast.on{opacity:1}
 footer{border-top:1px solid var(--line);padding:18px 0 30px;font-size:13px;color:var(--mut)}
+[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
@@ -116,7 +117,7 @@ function applyLang(){
 function render(){
  $("upd").textContent=updated?`${t("upd")} ${fmt(updated)}`:"";
  const counts={v:0,w:0,x:0};certs.forEach(c=>counts[st(c)]++);
- $("stats").innerHTML=state!=="ok"?"":[["",certs.length,t("total")],["v",counts.v,t("valid")],["w",counts.w,t("expiring")],["x",counts.x,t("expired")]].map(([k,n,l])=>`<div class="stat ${k}"><b>${n}</b><span>${esc(l)}</span></div>`).join("");
+ $("stats").innerHTML=state!=="ok"?"":[["",certs.length,t("total")],["v",counts.v,t("valid")],["w",counts.w,t("expiring")],["x",counts.x,t("expired")]].map(([k,n,l])=>`<div class="stat ${n?k:""}"><b>${n}</b><span>${esc(l)}</span></div>`).join("");
  const list=$("list");
  if(state!=="ok"){list.innerHTML=`<div class="empty">${esc(t(state==="err"?"offline":"loading"))}</div>`;return}
  const q=$("q").value.trim().toLowerCase(),f=$("f").value;
