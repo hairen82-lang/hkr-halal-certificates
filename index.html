@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HKR Beverage · Halal certificates</title>
+<meta name="description" content="Search HKR Beverage Sdn. Bhd. products and download their halal certificates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121412);--ink:light-dark(#141714,#eef1ee);--mut:light-dark(#5b625c,#a6aea7);--line:light-dark(#dfe3df,#2c312d);--card:light-dark(#f5f6f4,#1b1e1b);--g:#0b5d3b;--g2:light-dark(#e3f1e9,#16301f);--acc:#e0a300;--ok:light-dark(#0b6b40,#5fd39a);--warn:light-dark(#9a6400,#f2bf4b);--bad:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--g);color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:18px}
+.brand{font-weight:700}
+.lang{display:flex;gap:4px}
+.lang button{background:transparent;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:6px 12px;min-height:36px;font:inherit;font-size:14px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--g);border-color:#fff}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:28px 0 8px;font-weight:700}
+.lead{max-width:62ch;margin:0 0 22px;color:#e4f0e9}
+.search{display:flex;gap:10px;flex-wrap:wrap;padding-bottom:26px}
+.search input{flex:1 1 280px;font:inherit;font-size:17px;padding:14px 16px;border-radius:10px;border:0;min-height:52px;color:#141714;background:#fff}
+.search select{font:inherit;font-size:16px;padding:12px;border-radius:10px;border:0;min-height:52px;background:#fff;color:#141714}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;padding:18px 0;border-bottom:1px solid var(--line)}
+.stat b{display:block;font-size:30px;line-height:1.1}
+.stat span{color:var(--mut);font-size:14px}
+.stat.w b{color:var(--warn)}.stat.x b{color:var(--bad)}.stat.v b{color:var(--ok)}
+main{padding:22px 0 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--card);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:19px;line-height:1.25}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:14px;margin:0}
+.meta dt{color:var(--mut)}.meta dd{margin:0;overflow-wrap:anywhere}
+.pill{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--g2);color:var(--ok)}
+.pill.w{background:light-dark(#fff3d6,#3a2c08);color:var(--warn)}
+.pill.x{background:light-dark(#fde5e3,#3d1714);color:var(--bad)}
+.prods{font-size:14px;color:var(--mut);margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn.p{background:var(--g);border-color:var(--g);color:#fff}
+.empty{padding:40px 20px;text-align:center;color:var(--mut);background:var(--card);border-radius:14px;grid-column:1/-1}
+.note{font-size:14px;color:var(--mut)}
+.verify{margin-top:28px;padding:18px;border-left:4px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0}
+.verify a{color:var(--ok)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;white-space:pre-line}
+.toast.on{opacity:1}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;font-size:13px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="brand">HKR Beverage Sdn. Bhd.</div>
+   <div class="lang" role="group" aria-label="Language">
+    <button data-l="en" aria-pressed="true">EN</button><button data-l="ms" aria-pressed="false">BM</button><button data-l="zh" aria-pressed="false">中文</button>
+   </div>
+  </div>
+  <h1 data-t="title">Halal certificates</h1>
+  <p class="lead" data-t="lead">Search a product or SKU to check its halal certificate and download the PDF.</p>
+  <div class="search">
+   <input id="q" type="search" autocomplete="off" aria-label="Search" placeholder="Product, SKU or certificate no.">
+   <select id="f" aria-label="Status">
+    <option value="all" data-t="all">All</option>
+    <option value="v" data-t="valid">Valid</option>
+    <option value="w" data-t="expiring">Expiring soon</option>
+    <option value="x" data-t="expired">Expired</option>
+   </select>
+  </div>
+ </div>
+</header>
+<div class="wrap">
+ <div class="stats" id="stats"></div>
+ <main>
+  <div id="list" class="grid"><div class="empty">Loading…</div></div>
+  <div class="verify">
+   <strong data-t="vtitle">Verify independently</strong>
+   <p class="note" style="margin:4px 0 0"><span data-t="vbody">Every certificate number can be checked on the official Malaysian halal portal:</span> <a href="https://myehalal.halal.gov.my/portal-halal/v1/index.php" target="_blank" rel="noopener">myehalal.halal.gov.my</a></p>
+  </div>
+ </main>
+</div>
+<footer><div class="wrap"><span data-t="foot">Certificates are published by HKR Beverage Sdn. Bhd. Status is calculated from the expiry date on each certificate.</span> <span id="upd"></span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const T={
+en:{title:"Halal certificates",lead:"Search a product or SKU to check its halal certificate and download the PDF.",ph:"Product, SKU or certificate no.",all:"All",valid:"Valid",expiring:"Expiring soon",expired:"Expired",total:"Certificates",vtitle:"Verify independently",vbody:"Every certificate number can be checked on the official Malaysian halal portal:",foot:"Certificates are published by HKR Beverage Sdn. Bhd. Status is calculated from the expiry date on each certificate.",open:"Open PDF",download:"Download",copy:"Copy details",no:"Cert no.",by:"Issued by",exp:"Expires",sku:"SKU",days:"days left",ago:"days ago",loading:"Loading…",none:"No certificates published yet.",nomatch:"No certificate matches your search.",offline:"Certificates could not be loaded. Please refresh the page.",nofile:"PDF not available",copied:"Copied",upd:"Last updated:"},
+ms:{title:"Sijil halal",lead:"Cari produk atau SKU untuk menyemak sijil halal dan muat turun PDF.",ph:"Produk, SKU atau no. sijil",all:"Semua",valid:"Sah",expiring:"Hampir tamat",expired:"Tamat tempoh",total:"Sijil",vtitle:"Semak sendiri",vbody:"Setiap nombor sijil boleh disemak di portal halal rasmi Malaysia:",foot:"Sijil diterbitkan oleh HKR Beverage Sdn. Bhd. Status dikira daripada tarikh tamat pada setiap sijil.",open:"Buka PDF",download:"Muat turun",copy:"Salin butiran",no:"No. sijil",by:"Dikeluarkan oleh",exp:"Tamat",sku:"SKU",days:"hari lagi",ago:"hari lalu",loading:"Memuatkan…",none:"Belum ada sijil diterbitkan.",nomatch:"Tiada sijil sepadan dengan carian anda.",offline:"Sijil tidak dapat dimuatkan. Sila muat semula halaman.",nofile:"PDF tiada",copied:"Disalin",upd:"Dikemas kini:"},
+zh:{title:"Halal 清真证书",lead:"搜索产品或 SKU，查看 Halal 证书状态并下载 PDF。",ph:"产品、SKU 或证书编号",all:"全部",valid:"有效",expiring:"即将到期",expired:"已过期",total:"证书总数",vtitle:"独立核实",vbody:"每个证书编号都可以在马来西亚官方 Halal 网站核实：",foot:"证书由 HKR Beverage Sdn. Bhd. 发布。状态根据每张证书的到期日期计算。",open:"打开 PDF",download:"下载",copy:"复制信息",no:"证书编号",by:"签发机构",exp:"到期",sku:"SKU",days:"天后到期",ago:"天前过期",loading:"加载中…",none:"还没有发布任何证书。",nomatch:"没有符合搜索的证书。",offline:"证书无法加载，请刷新页面。",nofile:"暂无 PDF",copied:"已复制",upd:"最后更新："}
+};
+const WARN=90;
+let L="en";try{L=localStorage.getItem("hkr-lang")||(navigator.language||"").slice(0,2).replace(/^(?!ms|zh).*/,"en")}catch(e){}
+let certs=[],state="loading",updated="";
+const $=i=>document.getElementById(i);
+const t=k=>T[L][k]||T.en[k]||k;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const left=c=>{const d=pd(c.expiry);return d?Math.round((d-today())/864e5):-1e9};
+const st=c=>{const n=left(c);return n<0?"x":n<=WARN?"w":"v"};
+const fmt=s=>{const d=pd(s);return d?d.toLocaleDateString(L==="zh"?"zh-CN":L==="ms"?"ms-MY":"en-GB",{day:"numeric",month:"short",year:"numeric"}):"—"};
+const safeFile=f=>/^[A-Za-z0-9._-]+$/.test(f||"")?"files/"+f:"";
+const toast=m=>{const e=$("toast");e.textContent=m;e.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove("on"),2200)};
+
+function applyLang(){
+ document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+ $("q").placeholder=t("ph");
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ render();
+}
+function render(){
+ $("upd").textContent=updated?`${t("upd")} ${fmt(updated)}`:"";
+ const counts={v:0,w:0,x:0};certs.forEach(c=>counts[st(c)]++);
+ $("stats").innerHTML=state!=="ok"?"":[["",certs.length,t("total")],["v",counts.v,t("valid")],["w",counts.w,t("expiring")],["x",counts.x,t("expired")]].map(([k,n,l])=>`<div class="stat ${k}"><b>${n}</b><span>${esc(l)}</span></div>`).join("");
+ const list=$("list");
+ if(state!=="ok"){list.innerHTML=`<div class="empty">${esc(t(state==="err"?"offline":"loading"))}</div>`;return}
+ const q=$("q").value.trim().toLowerCase(),f=$("f").value;
+ const rows=certs.filter(c=>(!q||[c.products,c.skus,c.certNo,c.body,c.notes].join(" ").toLowerCase().includes(q))&&(f==="all"||st(c)===f)).sort((a,b)=>(a.products||"").localeCompare(b.products||""));
+ if(!rows.length){list.innerHTML=`<div class="empty">${esc(t(certs.length?"nomatch":"none"))}</div>`;return}
+ list.innerHTML=rows.map((c,i)=>{
+  const s=st(c),n=left(c),prods=(c.products||"").split(/\n+/).map(x=>x.trim()).filter(Boolean),href=safeFile(c.file);
+  const lbl=s==="x"?`${t("expired")} · ${-n} ${t("ago")}`:s==="w"?`${t("expiring")} · ${n} ${t("days")}`:t("valid");
+  const file=href?`<a class="btn p" href="${esc(href)}" target="_blank" rel="noopener">${esc(t("open"))}</a><a class="btn" href="${esc(href)}" download>${esc(t("download"))}</a>`:`<span class="note">${esc(t("nofile"))}</span>`;
+  return `<article class="card"><span class="pill ${s==="v"?"":s}">${esc(lbl)}</span>
+   <h3>${esc(prods[0]||"—")}</h3>${prods.length>1?`<p class="prods">+ ${esc(prods.slice(1).join(", "))}</p>`:""}
+   <dl class="meta"><dt>${esc(t("no"))}</dt><dd>${esc(c.certNo)}</dd><dt>${esc(t("by"))}</dt><dd>${esc(c.body)}</dd><dt>${esc(t("exp"))}</dt><dd>${esc(fmt(c.expiry))}</dd>${c.skus?`<dt>${esc(t("sku"))}</dt><dd>${esc(c.skus)}</dd>`:""}</dl>
+   ${c.notes?`<p class="prods">${esc(c.notes)}</p>`:""}
+   <div class="acts">${file}<button class="btn" data-i="${certs.indexOf(c)}">${esc(t("copy"))}</button></div></article>`;
+ }).join("");
+}
+$("q").addEventListener("input",render);
+$("f").addEventListener("change",render);
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("hkr-lang",L)}catch(e){}applyLang()}));
+$("list").addEventListener("click",async e=>{
+ const b=e.target.closest("button[data-i]");if(!b)return;
+ const c=certs[+b.dataset.i];if(!c)return;
+ const href=safeFile(c.file),url=href?new URL(href,location.href).href:"";
+ const txt=`HKR Beverage Sdn. Bhd.\n${(c.products||"").split("\n").filter(Boolean).join(", ")}\n${t("no")}: ${c.certNo}\n${t("by")}: ${c.body}\n${t("exp")}: ${fmt(c.expiry)}${c.skus?`\n${t("sku")}: ${c.skus}`:""}${url?`\n${url}`:""}`;
+ try{await navigator.clipboard.writeText(txt);toast(t("copied"))}catch(err){toast(txt)}
+});
+applyLang();
+fetch("certs.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{certs=Array.isArray(d.certs)?d.certs:[];updated=d.updated||"";state="ok";render()}).catch(()=>{state="err";render()});
+}
+</script>
+</body>
+</html>
