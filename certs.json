@@ -96,6 +96,121 @@
       "file": "9757240000.pdf",
       "notes": "Manufacturer: Yuyao Wanshida Food Co., Ltd., Ningbo, Zhejiang. Certificate covers 82 items; HKR products are items 21-42 (konnyaku jelly balls 魔芋果冻球) and items 68-82 (popping boba 爆珠). Registration 3302/09015.",
       "verify": "https://www.ehalal.cn"
+    },
+    {
+      "products": "KULA RED BEAN IN SYRUP 3.44KG (THAILAND)\nKULA ALOE VERA IN SYRUP 3.027KG (THAILAND)",
+      "skus": "",
+      "certNo": "2569072822",
+      "body": "CICOT (The Central Islamic Council of Thailand)",
+      "issued": "2026-04-23",
+      "expiry": "2027-04-16",
+      "file": "2569072822.pdf",
+      "notes": "Entrepreneur: Hugoware Global Enterprise (Johor Bahru). Produced by First Canned Food (Thai) Co., Ltd. Brand KULA. Red Bean in syrup 3,440 g; Aloe Vera with white sugar syrup 3,027 g. CICOT registration U824/2025. 红豆 芦荟.",
+      "verify": "https://www.halal.or.th"
+    },
+    {
+      "products": "AIYU JELLY POWDER (ICE JELLY POWDER)",
+      "skus": "",
+      "certNo": "A246059",
+      "body": "JAKIM / MAIJ (Johor)",
+      "issued": "2025-02-01",
+      "expiry": "2027-01-31",
+      "file": "A246059.pdf",
+      "notes": "Manufacturer: Happy Grass Products Sdn. Bhd., Pontian, Johor. Item 11: Serbuk Ais Jeli (Ice Jelly Powder). Ref: JAKIM.700-2/3/1 029-04/2009. Aiyu jelly 爱玉冻."
+    },
+    {
+      "products": "GUILING GRASS JELLY POWDER 1.1KG",
+      "skus": "",
+      "certNo": "A246059",
+      "body": "JAKIM / MAIJ (Johor)",
+      "issued": "2025-02-01",
+      "expiry": "2027-01-31",
+      "file": "A246059-guiling.pdf",
+      "notes": "Manufacturer: Happy Grass Products Sdn. Bhd., Pontian, Johor. Item 13: Serbuk Cincau Puding (Guiling Grass Jelly Powder). Ref: JAKIM.700-2/3/1 029-04/2009. 龟苓膏 仙草冻."
+    },
+    {
+      "products": "TANG WU 湯武 / 茗緯 PRODUCTS (TAIWAN)",
+      "skus": "",
+      "certNo": "AP06701060125",
+      "body": "THIDA (Taiwan Halal Integrity Development Association), recognised by JAKIM",
+      "issued": "2025-01-11",
+      "expiry": "2027-01-10",
+      "file": "AP06701060125.pdf",
+      "notes": "Manufacturer: Tang Wu Biotechnology Enterprise Co., Ltd. (Taiwan). Covers 168 items: flavored syrups and juice (114), nata de coco (22), agar jelly and konjac (9), flavoring powders (17), tea leaves, creamer and others (6). Brands: Faunus, Sourdough, SWAN Sirop.",
+      "verify": "https://www.thida.org"
+    },
+    {
+      "products": "MELISUN 美力香 PRODUCTS (TAIWAN)",
+      "skus": "",
+      "certNo": "CP62902021224",
+      "body": "THIDA (Taiwan Halal Integrity Development Association), recognised by JAKIM",
+      "issued": "2024-12-04",
+      "expiry": "2026-12-03",
+      "file": "CP62902021224.pdf",
+      "notes": "Manufacturer: Melisun Food Co., Ltd. (Taiwan). Covers 43 items: syrups (Presotea, Casa), tea powders incl. matcha, oolong, Ceylon, Earl Grey (Fang Ming Lu), milk tea and beverage powders, coffee whitener, CASA instant boba milk tea.",
+      "verify": "https://www.thida.org"
+    },
+    {
+      "products": "PASSION FRUIT CORDIAL (MALAYSIA)",
+      "skus": "",
+      "certNo": "E19333",
+      "body": "JAKIM / JAINS (Negeri Sembilan)",
+      "issued": "2025-11-16",
+      "expiry": "2027-11-15",
+      "file": "E19333.pdf",
+      "notes": "Manufacturer: Hallmark Beverage Industry Sdn. Bhd., Port Dickson, Negeri Sembilan. Item 60: Passion Fruit Cordial. Ref: JAKIM.700-2/3/1 088-05/2017. 百香果."
+    },
+    {
+      "products": "BANANA FLAVORED PREMIX POWDER\nBLUE CORAL FLAVORED PREMIX POWDER\nBLUEBERRY FLAVORED PREMIX POWDER\nCHOCOLATE PREMIX POWDER\nCOCONUT FLAVORED PREMIX POWDER",
+      "skus": "",
+      "certNo": "E34871",
+      "body": "JAKIM",
+      "issued": "2026-05-01",
+      "expiry": "2028-04-30",
+      "file": "E34871.pdf",
+      "notes": "Manufacturer: JW Mix Sdn. Bhd., Bukit Permai, Kuala Lumpur. Items 2, 3, 5, 8, 10: banana, blue coral, blueberry, chocolate and coconut premix powders. Ref: JAKIM.700-2/3/1 031-01/2017. 香蕉 蓝莓 巧克力 椰子."
+    },
+    {
+      "products": "CASA BLACK TEA (VIETNAM)\nCASA JASMINE GREEN TEA (VIETNAM)",
+      "skus": "",
+      "certNo": "HCA 975/JAKIM",
+      "body": "HCA (Vietnam), JAKIM scheme",
+      "issued": "2026-06-13",
+      "expiry": "2027-06-13",
+      "file": "HCA975.pdf",
+      "notes": "Manufacturer: Casa Company Limited, Ho Chi Minh City, Vietnam. Items 4 Black Tea and 7 Jasmine Green Tea. 红茶 茉莉绿茶.",
+      "verify": "https://www.halal.vn"
+    },
+    {
+      "products": "MELISUN PRODUCTS (VIETNAM)",
+      "skus": "",
+      "certNo": "HVN-JAKIM-2026-127",
+      "body": "Halal Vietnam (HVN), accredited by JAKIM",
+      "issued": "2026-05-06",
+      "expiry": "2027-05-05",
+      "file": "HVN-JAKIM-2026-127.pdf",
+      "notes": "Manufacturer: Melisun Company Limited, Tay Ninh, Vietnam. Covers 33 items: tapioca pearls, coconut jelly, nata de coco, flavor syrups (incl. wintermelon, passion fruit, brown sugar), matcha, caramel, pistachio and chocolate sauces.",
+      "verify": "https://halalvietnam.vn"
+    },
+    {
+      "products": "THINSWELL 馨芝味 PRODUCTS (CHINA)",
+      "skus": "",
+      "certNo": "SSPY-201318-33564",
+      "body": "SSPY (Shaanxi, China), recognised by JAKIM",
+      "issued": "2024-06-25",
+      "expiry": "2027-06-24",
+      "file": "SSPY-201318-33564.pdf",
+      "notes": "Manufacturer: ZheJiang Thinswell Food Co., Ltd., Jiaxing, Zhejiang. Covers 27 items: concentrated syrups and juice, jams, coconut milk, light cream, oat milk, chocolate and caramel sauce, coffee beans."
+    },
+    {
+      "products": "COCOA COOKIE CRUMBS (OREO TYPE) (CHINA)",
+      "skus": "",
+      "certNo": "SSPY-201318-34155",
+      "body": "SSPY (Shaanxi, China), recognised by JAKIM",
+      "issued": "2025-06-20",
+      "expiry": "2027-06-19",
+      "file": "SSPY-201318-34155.pdf",
+      "notes": "Manufacturer: Dinghui Health Foods (Shandong) Co., Ltd. Covers 9 items: cocoa cookies, cocoa cookie crumbs and powder, butter crisps, caramel cookies, chocolate coating crisps, hazelnut chocolate crisp sauce, chocolate sauce."
     }
   ]
 }
