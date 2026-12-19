@@ -2,7 +2,7 @@
   "updated": "2026-12-19",
   "certs": [
     {
-      "products": "TAPIOCA PEARLS 3KG",
+      "products": "TAPIOCA PEARLS 3KG (TAIWAN)",
       "skus": "TROPICA",
       "certNo": "CP35101070126",
       "body": "THIDA (Taiwan Halal Integrity Development Association), recognised by JAKIM",
@@ -13,14 +13,14 @@
       "verify": "https://www.thida.org"
     },
     {
-      "products": "GRASS JELLY POWDER",
-      "skus": "PW018",
+      "products": "GRASS JELLY POWDER (TAIWAN)\nCHEESE FOAM POWDER (TAIWAN)",
+      "skus": "PW018, PW008",
       "certNo": "TP79901070826",
       "body": "THIDA (Taiwan Halal Integrity Development Association), recognised by JAKIM",
       "issued": "2026-08-10",
       "expiry": "2027-08-09",
       "file": "TP79901070826.pdf",
-      "notes": "Manufacturer: Empire Eagle Food Co., Ltd. (Taiwan). Certificate covers 66 items; this product is item D03 (Grass Jelly Powder, 500g and 1KG bags).",
+      "notes": "Grass Jelly Powder = PW018 (item D03), Cheese Foam Powder = PW008 (item B02). Manufacturer: Empire Eagle Food Co., Ltd. (Taiwan); certificate covers 66 items.",
       "verify": "https://www.thida.org"
     }
   ]
