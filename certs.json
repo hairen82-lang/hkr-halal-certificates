@@ -3,13 +3,13 @@
   "certs": [
     {
       "products": "TAPIOCA PEARLS 3KG",
-      "skus": "TAPIOCA PEARLS TAIWAN",
+      "skus": "TROPICA",
       "certNo": "CP35101070126",
-      "body": "JAKIM",
-      "issued": "2026-01-26",
+      "body": "THIDA (Taiwan Halal Integrity Development Association), recognised by JAKIM",
+      "issued": "2026-01-30",
       "expiry": "2028-01-29",
-      "file": "",
-      "notes": ""
+      "file": "CP35101070126.pdf",
+      "notes": "Manufacturer: Hong Jie Biotechnology Co., Ltd. (Taiwan). Covers the Tapioca Pearls series (8 items)."
     }
   ]
 }
