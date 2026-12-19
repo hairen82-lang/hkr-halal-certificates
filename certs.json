@@ -22,6 +22,69 @@
       "file": "TP79901070826.pdf",
       "notes": "Grass Jelly Powder = PW018 (item D03), Cheese Foam Powder = PW008 (item B02). Manufacturer: Empire Eagle Food Co., Ltd. (Taiwan); certificate covers 66 items.",
       "verify": "https://www.thida.org"
+    },
+    {
+      "products": "YINZHIJIAN 饮之健 PRODUCTS (CHINA)",
+      "skus": "",
+      "certNo": "1751240000",
+      "body": "SHC (Shandong Halal Certification Service, China), recognised by JAKIM",
+      "issued": "2025-01-02",
+      "expiry": "2028-01-12",
+      "file": "1751240000.pdf",
+      "notes": "Manufacturer: Shangqiu Yinzhijian Biotechnology Co., Ltd. (China). Covers 443 items: milk tea and fruit powders, syrups, jams, purees, popping boba, tapioca, jelly and canned goods. Registration 4100/01435.",
+      "verify": "https://www.ehalal.cn"
+    },
+    {
+      "products": "TAPIOCA PEARLS 1KG (THAILAND)",
+      "skus": "",
+      "certNo": "2569072202",
+      "body": "CICOT (The Central Islamic Council of Thailand)",
+      "issued": "2026-04-07",
+      "expiry": "2027-04-06",
+      "file": "2569072202.pdf",
+      "notes": "Manufacturer: Yo Yi Foods Co., Ltd. (Thailand). Covers Tapioca Starch Pearls, \"Yo Yi Foods\" brand. CICOT registration P290/2022.",
+      "verify": "https://www.halal.or.th"
+    },
+    {
+      "products": "NON DAIRY CREAMER FES 35 (MALAYSIA)",
+      "skus": "",
+      "certNo": "A224521",
+      "body": "JAKIM / MAIJ (Johor)",
+      "issued": "2024-08-01",
+      "expiry": "2026-07-31",
+      "file": "A224521.pdf",
+      "notes": "Manufacturer: Food Excellence Specialist Sdn. Bhd., Pasir Gudang, Johor. Covers 10 non dairy creamers: FES 35D, Foamer FES 21F, FES 15KB-A01, FES 21F-A01, FES 32, FES 35, FES 35KB, FES 35P, FES 60S, FES 70."
+    },
+    {
+      "products": "TEA 600G (TAIWAN)",
+      "skus": "",
+      "certNo": "CP48901020826",
+      "body": "THIDA (Taiwan Halal Integrity Development Association), recognised by JAKIM",
+      "issued": "2026-08-31",
+      "expiry": "2028-08-30",
+      "file": "CP48901020826.pdf",
+      "notes": "Manufacturer: For Hope International Co., Ltd. (Taiwan). Covers 23 tea items: black, green, oolong and jasmine green tea, incl. 600g bags.",
+      "verify": "https://www.thida.org"
+    },
+    {
+      "products": "EARL GREY BLACK TEA (PLANTEX)",
+      "skus": "",
+      "certNo": "E43256",
+      "body": "JAKIM / JAIPk (Perak)",
+      "issued": "2026-07-16",
+      "expiry": "2028-07-15",
+      "file": "E43256.pdf",
+      "notes": "Manufacturer: Yi Dah Xing Food Factory (M) Sdn Bhd, Ipoh, Perak. Item 17: Earl Grey Black Tea / Teh Hitam Earl Grey."
+    },
+    {
+      "products": "JASMINE GREEN TEA (PLANTEX)",
+      "skus": "",
+      "certNo": "E43258",
+      "body": "JAKIM / JAIPk (Perak)",
+      "issued": "2026-07-16",
+      "expiry": "2028-07-15",
+      "file": "E43258.pdf",
+      "notes": "Manufacturer: Yi Dah Xing Food Factory (M) Sdn Bhd, Ipoh, Perak. Item 29: Jasmine Green Tea / Teh Hijau Jasmin."
     }
   ]
 }
