@@ -1,0 +1,17 @@
+[Unit]
+Description=HKR Shopee chat auto-reply
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=shopeebot
+WorkingDirectory=/opt/shopee-bot
+ExecStart=/opt/shopee-bot/.venv/bin/python -m bot run
+Restart=always
+RestartSec=15
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/shopee-bot/data
+
+[Install]
+WantedBy=multi-user.target
