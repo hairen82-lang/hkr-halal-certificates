@@ -26,7 +26,7 @@ class Config:
     model: str = "claude-opus-5-6"
     mode: str = "dry_run"
     test_buyer_ids: set[str] = field(default_factory=set)
-    send_handoff_notice: bool = False
+    send_handoff_notice: bool = True
     handoff_mute_hours: float = 24
     human_quiet_hours: float = 12
     delivery_alert_days: float = 7
@@ -60,7 +60,7 @@ def from_env() -> Config:
         model=env("CLAUDE_MODEL") or Config.model,
         mode=mode,
         test_buyer_ids={x.strip() for x in (env("TEST_BUYER_IDS") or "").split(",") if x.strip()},
-        send_handoff_notice=(env("SEND_HANDOFF_NOTICE") or "").lower() in ("1", "true", "yes"),
+        send_handoff_notice=(env("SEND_HANDOFF_NOTICE") or "true").lower() in ("1", "true", "yes"),
         handoff_mute_hours=float(env("HANDOFF_MUTE_HOURS") or 24),
         human_quiet_hours=float(env("HUMAN_QUIET_HOURS") or 12),
         delivery_alert_days=float(env("DELIVERY_ALERT_DAYS") or 7),

@@ -103,7 +103,7 @@ def write_faq(path, answers=None, modes=None):
 def bot(tmp_path):
     path = tmp_path / "faq.csv"
     write_faq(path, {"产品有 Halal 吗？": HALAL, "包装规格多大？一箱几包？": PACK})
-    cfg = Config(partner_id=7, partner_key="key", shop_id=SHOP, mode="live", faq_path=path, data_dir=tmp_path / "d")
+    cfg = Config(partner_id=7, partner_key="key", shop_id=SHOP, mode="live", send_handoff_notice=False, faq_path=path, data_dir=tmp_path / "d")
     store = Store(cfg.data_dir)
     store.set("token", json.dumps({"access_token": "tok", "refresh_token": "r1", "expires": time.time() + 9999}))
     shopee = Shopee(cfg, store)
@@ -197,10 +197,19 @@ def test_quiet_when_colleague_replied(bot):
     assert bot.go() is None and not bot.http.sent
 
 
-def test_optional_handoff_notice(bot):
-    bot.cfg.send_handoff_notice = True
+def test_handoff_notice_is_sent_once(bot):
+    bot.cfg.send_handoff_notice = Config().send_handoff_notice  # 默认开启
+    bot.http.say("我要退款", age=200); bot.go()
+    bot.http.msgs[-1]["created_timestamp"] -= 100
+    bot.http.say("在吗？退款"); bot.go()
+    assert [t for _, t in bot.http.sent] == ["谢谢您的讯息！这个问题我请同事确认后尽快回复您。"]
+    assert bot.http.posts == ["send_message", "pin_conversation", "unread_conversation"]
+
+
+def test_handoff_notice_is_not_sent_in_dry_run(bot):
+    bot.cfg.send_handoff_notice, bot.cfg.mode = True, "dry_run"
     bot.http.say("我要退款"); bot.go()
-    assert "同事确认" in bot.http.sent[0][1]
+    assert not bot.http.posts
 
 
 def test_image_goes_to_human(bot):
