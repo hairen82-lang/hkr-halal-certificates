@@ -4,7 +4,7 @@
 目录与产品,包装规格多大？一箱几包？,,自动回复,都适用,一包几公斤 / What's the pack size? / Satu kotak berapa pek?,
 目录与产品,保质期多久？,,自动回复,都适用,可以放多久 / Shelf life? / Tahan berapa lama?,
 目录与产品,怎么保存？要冷藏吗？,,自动回复,都适用,要放冰箱吗 / How to store? / Kena simpan dalam peti sejuk?,
-目录与产品,产品有 Halal 吗？,,自动回复,都适用,有清真吗 / Halal certified? / Ada sijil halal?,
+目录与产品,产品有 Halal 吗？,有的。,自动回复,都适用,有清真吗 / Halal certified? / Ada sijil halal?,问指定产品的 Halal 时转人工
 目录与产品,有没有饮品配方或教做？,,自动回复,都适用,有配方吗 / Do you provide recipes? / Ada resipi?,
 价格,可以便宜一点吗？,,转人工,都适用,算便宜点 / Can give discount? / Boleh kurang sikit?,
 库存与交货,有现货吗？,,转人工,都适用,有货吗 / In stock? / Ada stok?,AutoCount 接通前，库存由同事确认
@@ -15,10 +15,10 @@
 售后,可以退货吗？,,转人工,都适用,可以退吗 / Return? / Boleh pulang?,
 售后,投诉,,转人工,都适用,很不满意 / I want to complain / Nak buat aduan,
 其他,看不懂、表里没有的问题,谢谢您的讯息！这个问题我请同事确认后尽快回复您。,转人工,都适用,任何其他问题,建议文字，可改
-Shopee 订单,几时发货？,,自动回复,Shopee,几时寄 / When will you ship? / Bila pos?,写平常几天内发货
+Shopee 订单,几时发货？,我们会尽快处理。,自动回复,Shopee,几时寄 / When will you ship? / Bila pos?,写平常几天内发货
 Shopee 订单,我的订单到哪了？,,自动回复,Shopee,我的货到哪里了 / Where is my parcel? / Barang saya sampai mana?,接 API 后可自动查订单状态和追踪号
 Shopee 订单,为什么还没收到？,,自动回复,Shopee,怎么还没到 / Haven't received yet / Kenapa belum sampai?,先查订单状态回复，超过预计日期转人工
-Shopee 订单,可以快点发货吗？,,转人工,Shopee,可以今天寄吗 / Can ship faster? / Boleh pos cepat?,
+Shopee 订单,可以快点发货吗？,好的。,自动回复,Shopee,请尽快发货 / Can ship faster? / Please ship ASAP / Boleh pos cepat?,指定日期的转人工
 Shopee 订单,可以改地址吗？,,转人工,Shopee,地址写错了 / Change address? / Nak tukar alamat,
 Shopee 订单,可以取消订单吗？,,转人工,Shopee,我要取消 / Cancel order? / Nak batal order,按 Shopee 取消规则处理
 Shopee 订单,可以备注要求吗？（如分开装、写字）,,自动回复,Shopee,可以帮我分开装吗 / Can I add a note? / Boleh tulis nota?,
@@ -35,3 +35,4 @@ Shopee 售后,包装会不会压坏？有没有加防撞？,,自动回复,Shopee
 Shopee 售后,收到少了或漏了怎么办？,,转人工,Shopee,少了一包 / Missing item / Barang kurang,请顾客拍照或拍开箱视频
 Shopee 售后,退款要多久？,,转人工,Shopee,几时退钱 / When will I get refund? / Bila dapat refund?,按 Shopee 退款流程
 Shopee 产品,你们有做批发吗？,有的，我们有做批发。请告诉我们您需要的产品和数量，同事会跟进。,自动回复,Shopee,有批发吗 / Do you do wholesale? / Ada jual borong?,只回答有没有批发；批发价转人工
+Shopee 订单,可以今天或指定日期发货吗？,,转人工,Shopee,可以今天寄吗 / Can ship today? / I need it by Friday / Boleh pos hari ini?,要看仓库当天能不能出货

@@ -53,9 +53,9 @@ Barang saya sampai mana?,订单查询,我的订单到哪了？
 怎么还没到,订单查询,为什么还没收到？
 Haven't received yet,订单查询,为什么还没收到？
 Kenapa belum sampai?,订单查询,为什么还没收到？
-可以今天寄吗,转人工,可以快点发货吗？
-Can ship faster?,转人工,可以快点发货吗？
-Boleh pos cepat?,转人工,可以快点发货吗？
+可以今天寄吗,转人工,可以今天或指定日期发货吗？
+Can ship faster?,回答,可以快点发货吗？
+Boleh pos cepat?,回答,可以快点发货吗？
 地址写错了,转人工,可以改地址吗？
 Change address?,转人工,可以改地址吗？
 Nak tukar alamat,转人工,可以改地址吗？
@@ -116,3 +116,10 @@ Ada jual borong?,回答,你们有做批发吗？
 批发价多少,转人工,
 Harga borong berapa?,转人工,
 我要 10 箱，批发多少钱,转人工,
+请尽快发货,回答,可以快点发货吗？
+Please ship ASAP,回答,可以快点发货吗？
+tolong pos cepat sikit ya,回答,可以快点发货吗？
+Can ship today?,转人工,可以今天或指定日期发货吗？
+星期五前要到，可以吗,转人工,可以今天或指定日期发货吗？
+你们的奶精有 halal 吗,转人工,
+Is the tapioca pearl halal certified by JAKIM?,转人工,

@@ -41,7 +41,7 @@ sudo mkdir -p data && sudo chown shopeebot data .env && sudo chmod 600 .env
 | --- | --- |
 | `check` | 检查问答表 |
 | `ask "有 halal 吗"` | 试问一句，不连 Shopee |
-| `evaluate` | 跑 `tests/cases.csv` 的 117 句测试问句（会用到 Claude API 额度） |
+| `evaluate` | 跑 `tests/cases.csv` 的 124 句测试问句（会用到 Claude API 额度） |
 | `auth-url`，然后 `auth <code>` | 授权店铺；code 在授权后跳转的网址里，10 分钟内有效 |
 | `probe` | 只读检查聊天、订单接口有没有权限 |
 | `run` | 启动 |

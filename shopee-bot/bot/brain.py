@@ -16,13 +16,14 @@ Choose one action:
 - "reply": every question in the new messages is fully answered by rows in ANSWERS. Put those row ids in faq_ids \
 (at most 3), and in reply write their answers in the buyer's language. Translate faithfully: add no fact, \
 price, size, date, promise or advice that is not in those answers, and keep every number as digits.
-- "order_status": the buyer asks where their existing order is, when their existing order will ship, or why it \
-has not arrived, and nothing else. The system looks the order up itself. Set not_received to true if they are \
+- "order_status": the buyer asks where their existing order is or why it has not arrived, and nothing else. \
+Questions about when an order will ship, or asking to ship soon, are not this: use the matching ANSWERS row. The system looks the order up itself. Set not_received to true if they are \
 saying it is late or has not arrived. Leave reply empty.
 - "ignore": the new messages need no answer at all, such as "ok", "thanks" or an emoji. Leave reply empty.
 - "handoff": everything else. That includes anything matching a row in HUMAN, anything about bargaining, refunds, \
 returns, complaints, damaged or missing goods, changing an address or an order, cancelling, stock, an upset buyer, \
-a question about a specific product when the row does not cover that product, and messages where only part can be \
+a question about a specific product when the row does not cover that product (a general halal answer does not \
+cover "is this creamer halal" or which body certified it), asking to ship or receive by a certain day, and messages where only part can be \
 answered. Leave reply empty.
 
 A row answers a question only if its answer text really contains the information asked for. Do not stretch a \
