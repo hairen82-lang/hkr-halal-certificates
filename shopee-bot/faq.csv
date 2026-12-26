@@ -1,5 +1,5 @@
 ﻿类别,顾客问题,你的答案（请填）,处理方式,适用平台,顾客可能这样问,备注
-目录与产品,你们卖什么产品？,,自动回复,都适用,你们有什么卖 / What products do you have? / Jual apa?,
+目录与产品,你们卖什么产品？,我们主要是饮料原料的批发供应商。在卖的产品，可以直接在我们的 Shopee 商店页面查看。,自动回复,都适用,你们有什么卖 / What products do you have? / Jual apa?,
 目录与产品,有没有某样产品？（如爆爆珠、黑糖珍珠、芋泥、果酱）,,自动回复,都适用,有爆爆珠吗 / Do you have popping boba? / Ada jual jem?,可写：目录里有的就说有并发目录，没有的就转人工
 目录与产品,包装规格多大？一箱几包？,,自动回复,都适用,一包几公斤 / What's the pack size? / Satu kotak berapa pek?,
 目录与产品,保质期多久？,,自动回复,都适用,可以放多久 / Shelf life? / Tahan berapa lama?,
@@ -22,7 +22,7 @@ Shopee 订单,可以快点发货吗？,,转人工,Shopee,可以今天寄吗 / Ca
 Shopee 订单,可以改地址吗？,,转人工,Shopee,地址写错了 / Change address? / Nak tukar alamat,
 Shopee 订单,可以取消订单吗？,,转人工,Shopee,我要取消 / Cancel order? / Nak batal order,按 Shopee 取消规则处理
 Shopee 订单,可以备注要求吗？（如分开装、写字）,,自动回复,Shopee,可以帮我分开装吗 / Can I add a note? / Boleh tulis nota?,
-Shopee 订单,可以货到付款（COD）吗？,,自动回复,Shopee,有 COD 吗 / COD available? / Boleh COD?,
+Shopee 订单,可以货到付款（COD）吗？,不好意思，我们没有货到付款（COD）。,自动回复,Shopee,有 COD 吗 / COD available? / Boleh COD?,
 Shopee 优惠,有没有优惠券或折扣？,,自动回复,Shopee,有 voucher 吗 / Any voucher? / Ada baucar?,
 Shopee 优惠,有没有包邮或免运券？,,自动回复,Shopee,包邮吗 / Free shipping? / Ada free shipping?,
 Shopee 产品,这两款有什么分别？,,自动回复,Shopee,A 和 B 哪个好 / What's the difference? / Apa beza?,可写主要产品之间的分别
@@ -34,3 +34,4 @@ Shopee 产品,什么时候补货？,,转人工,Shopee,几时有货 / When restoc
 Shopee 售后,包装会不会压坏？有没有加防撞？,,自动回复,Shopee,会不会漏 / Packing safe? / Bungkus elok tak?,
 Shopee 售后,收到少了或漏了怎么办？,,转人工,Shopee,少了一包 / Missing item / Barang kurang,请顾客拍照或拍开箱视频
 Shopee 售后,退款要多久？,,转人工,Shopee,几时退钱 / When will I get refund? / Bila dapat refund?,按 Shopee 退款流程
+Shopee 产品,你们有做批发吗？,有的，我们有做批发。请告诉我们您需要的产品和数量，同事会跟进。,自动回复,Shopee,有批发吗 / Do you do wholesale? / Ada jual borong?,只回答有没有批发；批发价转人工

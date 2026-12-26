@@ -212,6 +212,16 @@ def test_handoff_notice_is_not_sent_in_dry_run(bot):
     assert not bot.http.posts
 
 
+def test_gaps_lists_unanswered_but_not_sensitive(bot, capsys):
+    from bot.__main__ import cmd_gaps
+    bot.cfg.mode = "dry_run"
+    bot.http.say("我要退款", age=200); bot.go()
+    bot.http.msgs.clear(); bot.http.msgs.append({}); bot.http.say("保质期多久"); bot.http.msgs.pop(0); bot.go()
+    cmd_gaps(bot.cfg, None)
+    out = capsys.readouterr().out
+    assert "保质期多久" in out and "退款" not in out and "共 1 笔" in out
+
+
 def test_image_goes_to_human(bot):
     bot.http.say(kind="image"); assert bot.go().action == "handoff"
 

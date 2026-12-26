@@ -93,6 +93,16 @@ def cmd_report(cfg, args):
     print(f"{len(rows)} 笔 → {path}")
 
 
+def cmd_gaps(cfg, args):
+    """顾客问了、但问答表答不到的问题，用来决定下一批要补什么答案。"""
+    rows = Store(cfg.data_dir).db.execute(
+        "SELECT datetime(at,'unixepoch','+8 hours'),buyer_text,reason FROM log "
+        "WHERE action='handoff' AND reason NOT LIKE '敏感问题%' ORDER BY at DESC LIMIT 200").fetchall()
+    for at, text, reason in rows:
+        print(f"{at[:16]}  {' / '.join(text.splitlines())}\n    {reason}")
+    print(f"共 {len(rows)} 笔")
+
+
 def cmd_approve_live(cfg, args):
     if input(f"正式开启后会自动发消息给所有买家。要开启请输入「{CONFIRM}」：").strip() != CONFIRM:
         raise SystemExit("没有开启。")
@@ -118,6 +128,7 @@ def main():
         ("evaluate", cmd_evaluate, "跑全部测试问句"), ("auth-url", cmd_auth_url, "拿 Shopee 授权网址"),
         ("auth", cmd_auth, "输入授权 code"), ("probe", cmd_probe, "检查 Shopee 接口权限"),
         ("run", cmd_run, "启动机器人"), ("report", cmd_report, "导出记录"),
+        ("gaps", cmd_gaps, "列出顾客问了但答不到的问题"),
         ("approve-live", cmd_approve_live, "确认正式上线")]:
         s = sub.add_parser(name, help=help_)
         s.set_defaults(fn=fn)
